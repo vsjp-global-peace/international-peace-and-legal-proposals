@@ -104,7 +104,30 @@ They do not establish endorsement, adoption or approval of the Petition by the P
 ---
 ## United Nations Environment Programme Acknowledgement
 A subsequent communication from the **United Nations Environment Programme (UNEP), Office of Science**, dated **26 January 2026**, acknowledges receipt of correspondence concerning this Petition.
-**UNEP Reference:**  `UNE-2025-02940`
+**UNEP Reference:**  `UNE-2025-02940` 
+
+### UNEP Acknowledgement — Historical Documentary and Archival Registration
+
+- **Original Correspondence Date:** 26 January 2026
+- **UNEP Reference:** UNE-2025-02940
+- **Issuing Institution:** United Nations Environment Programme (UNEP)
+- **Issuing Office:** Office of Science
+- **Zenodo Archival Registration Date:** 25 December 2026
+- **Version DOI:** https://doi.org/10.5281/zenodo.25373691
+- **Zenodo Record:** https://zenodo.org/records/25373691
+- **Archive.today Record:** https://archive.today/CqelA
+- **Archive Capture:** 25 December 2026, 10:30:30 UTC
+
+This archival reference is included solely for historical documentary continuity, transparency, citation and non-commercial preservation.
+
+The original Petition and its existing publication records remain unchanged.
+
+Written requests for clarification and permission concerning archival publication and DOI registration were submitted to UNEP on two occasions. No response had been received as of 25 December 2026. The absence of a response is not represented as permission or institutional consent.
+
+All applicable rights in the original UNEP correspondence remain with their respective lawful rights holders. The CC BY 4.0 licence associated with the original Arctic Petition does not extend to the UNEP correspondence.
+
+This archival reference does not imply United Nations or UNEP endorsement, recognition, approval, appointment or institutional affiliation.
+
 The acknowledgement identifies the Petition by title and records receipt of the correspondence.
 The communication is signed by:
 **Andrea Hinwood**  Chief Scientist and Director  Office of Science  United Nations Environment Programme
